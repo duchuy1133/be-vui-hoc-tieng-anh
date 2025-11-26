@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Match the Word – Bé Vui Học Tiếng Anh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="match-page">
+<audio id="bgMusic" src="bg-music.mp3" loop></audio>
+<button id="musicToggle" class="music-btn">🔊 Nhạc</button>
+
+<div class="container">
+
+    <a href="index.html" class="back-link">← Quay lại</a>
+
+    <div class="title">Match the Word</div>
+
+    <!-- đổi p thành subtitle đúng CSS -->
+    <div class="subtitle">Chạm vào một hình rồi chọn từ tiếng Anh phù hợp.</div>
+<div class="progress-bar">
+    <div id="progress"></div>
+</div>
+
+    <div id="image-container" class="image-box">
+        Đang tải hình...
+    </div>
+
+    <div id="choices" class="choices"></div>
+
+    <div class="score-box">
+        ⭐ Điểm: <span id="score">0</span>
+    </div>
+
+</div>
+
+<script src="match.js"></script>
+
+</body>
+
+</html>
